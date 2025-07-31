@@ -1,0 +1,1 @@
+fundamental design patterns [🔗](https://kivy.org/doc/stable/gettingstarted/first_app.html)
